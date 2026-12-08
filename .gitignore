@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets: copy .env.example to .env locally, never commit .env
+.env
+
+# SQLite side files (the working database lives in ~/.setuhaul, not here)
+*.db-wal
+*.db-shm
